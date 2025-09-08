@@ -5,10 +5,6 @@ import ChangeColor from './components/changeColor'
 import PasswordGenerator from './components/passwordGenerator'
 function App() {
 
-
-
-
-
   return (
     <>
 
